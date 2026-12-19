@@ -1,4 +1,6 @@
-# Repository Guidance
+#Read `CODEMAP.md` first to find where code lives and how to verify it; update it in the same PR when files move (`python check_codemap.py` fails on stale paths).
+
+ Repository Guidance
 
 This is a public, provider-neutral hackathon preparation kit. Before changing it, read [README.md](README.md), the [sprint playbook](docs/PLAYBOOK.md), and [tool setup](docs/SETUP.md). For event-specific work, read that event's brief and source ledger.
 
