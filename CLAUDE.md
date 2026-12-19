@@ -1,4 +1,6 @@
-# Claude Code Project Guidance
+#Read `CODEMAP.md` first to find where code lives and how to verify it; update it in the same PR when files move (`python check_codemap.py` fails on stale paths).
+
+ Claude Code Project Guidance
 
 This is a public, provider-neutral hackathon preparation kit. Start with [AGENTS.md](AGENTS.md), [README.md](README.md), the [sprint playbook](docs/PLAYBOOK.md), and [tool setup](docs/SETUP.md).
 
